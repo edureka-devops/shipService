@@ -3,97 +3,118 @@ package org.edureka.shipping;
 import java.util.Date;
 
 public class Shipment {
-	int resourceId;
-	Date shipmentDate;
-	Date expiryDate;
-	String deliveryText;
-	Order order;
-	ShipmentLocation shipmentLocation;
-	Date deliveryDate;
-	int trackigNumber;
-	int chargeAmount;
+    int resourceId;
+    Date shipmentDate;
+    Date expiryDate;
+    String deliveryText;
+    Order order;
+    ShipmentLocation shipmentLocation;
+    Date deliveryDate;
+    int trackigNumber;
+    int chargeAmount;
 
-	public int getResourceId() {
-		return resourceId;
-	}
+    // NEW FIELDS for assignment
+    String shipmentStatus;      // e.g., Pending, Shipped, Delivered
+    double insuranceAmount;     // insurance cost for shipment
 
-	public void setResourceId(int resourceId) {
-		this.resourceId = resourceId;
-	}
+    public int getResourceId() {
+        return resourceId;
+    }
 
-	public Date getShipmentDate() {
-		return shipmentDate;
-	}
+    public void setResourceId(int resourceId) {
+        this.resourceId = resourceId;
+    }
 
-	public void setShipmentDate(Date shipmentDate) {
-		this.shipmentDate = shipmentDate;
-	}
+    public Date getShipmentDate() {
+        return shipmentDate;
+    }
 
-	public Date getExpiryDate() {
-		return expiryDate;
-	}
+    public void setShipmentDate(Date shipmentDate) {
+        this.shipmentDate = shipmentDate;
+    }
 
-	public void setExpiryDate(Date expiryDate) {
-		this.expiryDate = expiryDate;
-	}
+    public Date getExpiryDate() {
+        return expiryDate;
+    }
 
-	public String getDeliveryText() {
-		return deliveryText;
-	}
+    public void setExpiryDate(Date expiryDate) {
+        this.expiryDate = expiryDate;
+    }
 
-	public void setDeliveryText(String deliveryText) {
-		this.deliveryText = deliveryText;
-	}
+    public String getDeliveryText() {
+        return deliveryText;
+    }
 
-	public Order getOrder() {
-		return order;
-	}
+    public void setDeliveryText(String deliveryText) {
+        this.deliveryText = deliveryText;
+    }
 
-	public void setOrder(Order order) {
-		this.order = order;
-	}
+    public Order getOrder() {
+        return order;
+    }
 
-	public ShipmentLocation getShipmentLocation() {
-		return shipmentLocation;
-	}
+    public void setOrder(Order order) {
+        this.order = order;
+    }
 
-	public void setShipmentLocation(ShipmentLocation shipmentLocation) {
-		this.shipmentLocation = shipmentLocation;
-	}
+    public ShipmentLocation getShipmentLocation() {
+        return shipmentLocation;
+    }
 
-	public Date getDeliveryDate() {
-		return deliveryDate;
-	}
+    public void setShipmentLocation(ShipmentLocation shipmentLocation) {
+        this.shipmentLocation = shipmentLocation;
+    }
 
-	public void setDeliveryDate(Date deliveryDate) {
-		this.deliveryDate = deliveryDate;
-	}
+    public Date getDeliveryDate() {
+        return deliveryDate;
+    }
 
-	public int getTrackigNumber() {
-		return trackigNumber;
-	}
+    public void setDeliveryDate(Date deliveryDate) {
+        this.deliveryDate = deliveryDate;
+    }
 
-	public void setTrackigNumber(int trackigNumber) {
-		this.trackigNumber = trackigNumber;
-	}
+    public int getTrackigNumber() {
+        return trackigNumber;
+    }
 
-	public int getChargeAmount() {
-		return chargeAmount;
-	}
+    public void setTrackigNumber(int trackigNumber) {
+        this.trackigNumber = trackigNumber;
+    }
 
-	public void setChargeAmount(int chargeAmount) {
-		this.chargeAmount = chargeAmount;
-	}
+    public int getChargeAmount() {
+        return chargeAmount;
+    }
 
-	static class ShipmentLocation {
-		String firstName;
-		String lastName;
-		String streetAddress;
-		int Pincode;
-	}
+    public void setChargeAmount(int chargeAmount) {
+        this.chargeAmount = chargeAmount;
+    }
 
-	static class Order {
-		int resourceId;
-	}
+    // NEW getter/setter for shipmentStatus
+    public String getShipmentStatus() {
+        return shipmentStatus;
+    }
 
+    public void setShipmentStatus(String shipmentStatus) {
+        this.shipmentStatus = shipmentStatus;
+    }
+
+    // NEW getter/setter for insuranceAmount
+    public double getInsuranceAmount() {
+        return insuranceAmount;
+    }
+
+    public void setInsuranceAmount(double insuranceAmount) {
+        this.insuranceAmount = insuranceAmount;
+    }
+
+    static class ShipmentLocation {
+        String firstName;
+        String lastName;
+        String streetAddress;
+        int Pincode;
+    }
+
+    static class Order {
+        int resourceId;
+    }
 }
